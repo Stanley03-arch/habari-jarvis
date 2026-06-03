@@ -5,7 +5,6 @@ livekit==0.17.5
 livekit-agents==0.12.16
 livekit-plugins-groq==0.3.13
 livekit-plugins-silero==0.7.5
-torch==2.3.1+cpu
 transformers==4.45.2
 scipy==1.14.0
 numpy==1.26.4
